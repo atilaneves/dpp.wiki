@@ -22,6 +22,6 @@ invoke dpp.
 
 - The [GNU Scientific Library](https://www.gnu.org/software/gsl/) [[Examples]](https://github.com/bachmeil/dppexamples/tree/master/gsl)
 - [Gretl](http://gretl.sourceforge.net/) [[Examples]](https://github.com/bachmeil/dppexamples/tree/master/gretl)
-- [Octave mex files](https://octave.org/doc/interpreter/Mex_002dFiles.html#Mex_002dFiles) [[Examples]](https://github.com/bachmeil/dppexamples/tree/master/mex)
+- [Octave mex files - may work with Matlab too](https://octave.org/doc/interpreter/Mex_002dFiles.html#Mex_002dFiles) [[Examples]](https://github.com/bachmeil/dppexamples/tree/master/mex)
 - The [NLopt constrained nonlinear optimization library](https://nlopt.readthedocs.io/en/latest/) [[Examples]](https://github.com/bachmeil/dppexamples/tree/master/nlopt)
 - [Julia](https://julialang.org/) [[Forum post]](https://forum.dlang.org/post/fplmjoiggnxyuvuxpafa@forum.dlang.org) [[Github repo]](https://github.com/kaleidicassociates/juliad)
